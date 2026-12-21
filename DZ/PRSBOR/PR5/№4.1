@@ -1,0 +1,19 @@
+import math
+
+
+def calculate_rectangle_area(width, height):
+    """Вычисляет и возвращает площадь прямоугольника по его ширине и высоте."""
+    return width * height
+
+
+def calculate_circle_area(radius):
+    """Вычисляет и возвращает площадь круга по заданному радиусу."""
+    return math.pi * (radius ** 2)
+
+
+rect_width = float(input("Введите ширину прямоугольника: "))
+rect_height = float(input("Введите высоту прямоугольника: "))
+print(f"Площадь прямоугольника: {calculate_rectangle_area(rect_width, rect_height):.2f}")
+
+circle_radius = float(input("Введите радиус круга: "))
+print(f"Площадь круга: {calculate_circle_area(circle_radius):.2f}")
